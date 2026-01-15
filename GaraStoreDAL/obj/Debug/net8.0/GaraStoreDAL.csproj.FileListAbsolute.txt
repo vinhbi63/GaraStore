@@ -1,0 +1,14 @@
+D:\VJU\C#\GaraStoreDAL\bin\Debug\net8.0\GaraStoreDAL.deps.json
+D:\VJU\C#\GaraStoreDAL\bin\Debug\net8.0\GaraStoreDAL.runtimeconfig.json
+D:\VJU\C#\GaraStoreDAL\bin\Debug\net8.0\GaraStoreDAL.dll
+D:\VJU\C#\GaraStoreDAL\bin\Debug\net8.0\GaraStoreDAL.pdb
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\GaraStoreDAL.csproj.AssemblyReference.cache
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\GaraStoreDAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\GaraStoreDAL.AssemblyInfoInputs.cache
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\GaraStoreDAL.AssemblyInfo.cs
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\GaraStoreDAL.csproj.CoreCompileInputs.cache
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\GaraStoreDAL.dll
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\refint\GaraStoreDAL.dll
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\GaraStoreDAL.pdb
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\GaraStoreDAL.genruntimeconfig.cache
+D:\VJU\C#\GaraStoreDAL\obj\Debug\net8.0\ref\GaraStoreDAL.dll
